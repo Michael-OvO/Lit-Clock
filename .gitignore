@@ -17,6 +17,9 @@
 /.next/
 /out/
 
+# generated quote data
+/public/times/
+
 # production
 /build
 
